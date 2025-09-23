@@ -1,0 +1,11 @@
+﻿Сборка начата в 20:21...
+1>------ Сборка начата: проект: mxch11, Конфигурация: Debug x64 ------
+1>Source.c
+1>C:\Users\мхч\source\repos\mxch11\mxch11\Source.c(9,7): warning C4129: " ": нераспознанная escape-последовательность символов
+1>C:\Users\мхч\source\repos\mxch11\mxch11\Source.c(9,7): warning C4129: "_": нераспознанная escape-последовательность символов
+1>C:\Users\мхч\source\repos\mxch11\mxch11\Source.c(10,7): warning C4129: " ": нераспознанная escape-последовательность символов
+1>C:\Users\мхч\source\repos\mxch11\mxch11\Source.c(12,7): warning C4129: " ": нераспознанная escape-последовательность символов
+1>mxch11.vcxproj -> C:\Users\мхч\source\repos\mxch11\x64\Debug\mxch11.exe
+1>Сборка проекта "mxch11.vcxproj" завершена.
+========== Сборка: успешно выполнено — 1 , со сбоем — 0, в актуальном состоянии — 0, пропущено — 0 ==========
+========== Сборка завершено в 20:21 и заняло 08,162 с ==========
